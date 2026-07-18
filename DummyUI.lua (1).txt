@@ -626,77 +626,77 @@ Clover = {
 		}
 	},
 	Dark = {
-		['Shadow'] = Color3.fromRGB(15, 15, 15),
-		['Background'] = Color3.fromRGB(20, 20, 20),
-		['Page'] = Color3.fromRGB(18, 18, 18),
-		['Main'] = Color3.fromRGB(50, 50, 50),
-		['Text & Icon'] = Color3.fromRGB(230, 230, 230),
+		['Shadow'] = Color3.fromRGB(0, 0, 0),
+		['Background'] = Color3.fromRGB(8, 8, 8),
+		['Page'] = Color3.fromRGB(16, 16, 16),
+		['Main'] = Color3.fromRGB(38, 38, 38),
+		['Text & Icon'] = Color3.fromRGB(235, 235, 235),
 		['Function'] = {
 			['Toggle'] = {
-				['Background'] = Color3.fromRGB(25, 25, 25),
+				['Background'] = Color3.fromRGB(18, 18, 18),
 				['True'] = {
-					['Toggle Background'] = Color3.fromRGB(40, 40, 40),
-					['Toggle Value'] = Color3.fromRGB(70, 130, 180),
+					['Toggle Background'] = Color3.fromRGB(55, 55, 55),
+					['Toggle Value'] = Color3.fromRGB(185, 185, 185),
 				},
 				['False'] = {
-					['Toggle Background'] = Color3.fromRGB(30, 30, 30),
-					['Toggle Value'] = Color3.fromRGB(40, 40, 40),
+					['Toggle Background'] = Color3.fromRGB(26, 26, 26),
+					['Toggle Value'] = Color3.fromRGB(45, 45, 45),
 				}
 			},
 			['Label'] = {
-				['Background'] = Color3.fromRGB(25, 25, 25),
+				['Background'] = Color3.fromRGB(18, 18, 18),
 			},
 			['Dropdown'] = {
-				['Background'] = Color3.fromRGB(25, 25, 25),
-				['Value Background'] = Color3.fromRGB(20, 20, 20),
-				['Value Stroke'] = Color3.fromRGB(230, 230, 230),
+				['Background'] = Color3.fromRGB(18, 18, 18),
+				['Value Background'] = Color3.fromRGB(10, 10, 10),
+				['Value Stroke'] = Color3.fromRGB(128, 128, 128),
 				['Dropdown Select'] = {
-					['Background'] = Color3.fromRGB(20, 20, 20),
-					['Search'] = Color3.fromRGB(30, 30, 30),
-					['Item Background'] = Color3.fromRGB(30, 30, 30),
+					['Background'] = Color3.fromRGB(12, 12, 12),
+					['Search'] = Color3.fromRGB(20, 20, 20),
+					['Item Background'] = Color3.fromRGB(24, 24, 24),
 				}
 			},
 			['Slider'] = {
-				['Background'] = Color3.fromRGB(25, 25, 25),
-				['Value Background'] = Color3.fromRGB(20, 20, 20),
-				['Value Stroke'] = Color3.fromRGB(230, 230, 230),
-				['Slider Bar'] = Color3.fromRGB(40, 40, 40),
-				['Slider Bar Value'] = Color3.fromRGB(70, 130, 180),
-				['Circle Value'] = Color3.fromRGB(255, 255, 255)
+				['Background'] = Color3.fromRGB(18, 18, 18),
+				['Value Background'] = Color3.fromRGB(10, 10, 10),
+				['Value Stroke'] = Color3.fromRGB(128, 128, 128),
+				['Slider Bar'] = Color3.fromRGB(45, 45, 45),
+				['Slider Bar Value'] = Color3.fromRGB(170, 170, 170),
+				['Circle Value'] = Color3.fromRGB(235, 235, 235)
 			},
 			['Code'] = {
-				['Background'] = ColorSequence.new{ColorSequenceKeypoint.new(0, Color3.fromRGB(25, 25, 25)), ColorSequenceKeypoint.new(1, Color3.fromRGB(25, 25, 25))},
-				['Background Code'] = Color3.fromRGB(35, 35, 35),
-				['Background Code Value'] = Color3.fromRGB(28, 28, 28),
-				['ScrollingFrame Code'] = Color3.fromRGB(150, 150, 150)
+				['Background'] = ColorSequence.new{ColorSequenceKeypoint.new(0, Color3.fromRGB(14, 14, 14)), ColorSequenceKeypoint.new(1, Color3.fromRGB(18, 18, 18))},
+				['Background Code'] = Color3.fromRGB(24, 24, 24),
+				['Background Code Value'] = Color3.fromRGB(14, 14, 14),
+				['ScrollingFrame Code'] = Color3.fromRGB(110, 110, 110)
 			},
 			['Button'] = {
-				['Background'] = Color3.fromRGB(25, 25, 25),
-				['Click'] = Color3.fromRGB(230, 230, 230)
+				['Background'] = Color3.fromRGB(18, 18, 18),
+				['Click'] = Color3.fromRGB(220, 220, 220)
 			},
 			['Textbox'] = {
-				['Background'] = Color3.fromRGB(25, 25, 25),
-				['Value Background'] = Color3.fromRGB(20, 20, 20),
-				['Value Stroke'] = Color3.fromRGB(230, 230, 230),
+				['Background'] = Color3.fromRGB(18, 18, 18),
+				['Value Background'] = Color3.fromRGB(10, 10, 10),
+				['Value Stroke'] = Color3.fromRGB(128, 128, 128),
 			},
 			['Keybind'] = {
-				['Background'] = Color3.fromRGB(25, 25, 25),
-				['Value Background'] = Color3.fromRGB(20, 20, 20),
-				['Value Stroke'] = Color3.fromRGB(230, 230, 230),
+				['Background'] = Color3.fromRGB(18, 18, 18),
+				['Value Background'] = Color3.fromRGB(10, 10, 10),
+				['Value Stroke'] = Color3.fromRGB(128, 128, 128),
 				['True'] = {
-					['Toggle Background'] = Color3.fromRGB(40, 40, 40),
-					['Toggle Value'] = Color3.fromRGB(70, 130, 180),
+					['Toggle Background'] = Color3.fromRGB(55, 55, 55),
+					['Toggle Value'] = Color3.fromRGB(185, 185, 185),
 				},
 				['False'] = {
-					['Toggle Background'] = Color3.fromRGB(30, 30, 30),
-					['Toggle Value'] = Color3.fromRGB(40, 40, 40),
+					['Toggle Background'] = Color3.fromRGB(26, 26, 26),
+					['Toggle Value'] = Color3.fromRGB(45, 45, 45),
 				}
 			},
 			['Color Picker'] = {
-				['Background'] = Color3.fromRGB(25, 25, 25),
+				['Background'] = Color3.fromRGB(18, 18, 18),
 				['Color Select'] = {
-					['Background'] = Color3.fromRGB(20, 20, 20),
-					['UIStroke'] = Color3.fromRGB(230, 230, 230),
+					['Background'] = Color3.fromRGB(10, 10, 10),
+					['UIStroke'] = Color3.fromRGB(128, 128, 128),
 				}
 			}
 		}
@@ -1120,7 +1120,7 @@ do
 		UICorner_1.CornerRadius = UDim.new(0,4)
 
 		UIStroke_1.Parent = DropdownValue
-		UIStroke_1.Color = Color3.fromRGB(255,255,255)
+		UIStroke_1.Color = Color3.fromRGB(128,128,128)
 		UIStroke_1.Thickness = 1
 		UIStroke_1.Transparency = 0.95
 
@@ -1192,7 +1192,7 @@ do
 		UICorner_1.CornerRadius = UDim.new(0,4)
 
 		UIStrokeDropdown_1.Parent = DropdownSelect
-		UIStrokeDropdown_1.Color = Color3.fromRGB(255,255,255)
+		UIStrokeDropdown_1.Color = Color3.fromRGB(128,128,128)
 		UIStrokeDropdown_1.Thickness = 1
 		UIStrokeDropdown_1.Transparency = 1
 
@@ -1634,9 +1634,10 @@ function Library:Window(p)
 	Background_1.Name = "Background"
 	Background_1.Parent = Shadow_1
 	Background_1.AnchorPoint = Vector2.new(0.5, 0.5)
-	Background_1.BackgroundColor3 = Color3.fromRGB(29, 28, 38)
+	Background_1.BackgroundColor3 = Color3.fromRGB(8, 8, 8)
 	Background_1.BorderColor3 = Color3.fromRGB(0,0,0)
 	Background_1.BorderSizePixel = 0
+	Background_1.BackgroundTransparency = 0.12
 	Background_1.Position = UDim2.new(0.5, 0,0.5, 0)
 	Background_1.Size = UDim2.new(1, 0,1, 0)
 	Background_1.ClipsDescendants = true
@@ -1703,7 +1704,7 @@ function Library:Window(p)
 
 	Frame_5.Parent = Topbar_1
 	Frame_5.AnchorPoint = Vector2.new(0, 1)
-	Frame_5.BackgroundColor3 = Color3.fromRGB(24,24,31)
+	Frame_5.BackgroundColor3 = Color3.fromRGB(38,38,38)
 	Frame_5.BorderColor3 = Color3.fromRGB(0,0,0)
 	Frame_5.BorderSizePixel = 0
 	Frame_5.Position = UDim2.new(0, 0,1, 0)
@@ -2070,9 +2071,10 @@ function Library:Window(p)
 		InPage_1.Name = "InPage"
 		InPage_1.Parent = Page_1
 		InPage_1.AnchorPoint = Vector2.new(0.5 ,0.5)
-		InPage_1.BackgroundColor3 = Color3.fromRGB(24,24,31)
+		InPage_1.BackgroundColor3 = Color3.fromRGB(16,16,16)
 		InPage_1.BorderColor3 = Color3.fromRGB(0,0,0)
 		InPage_1.BorderSizePixel = 0
+		InPage_1.BackgroundTransparency = 0.1
 		InPage_1.Size = UDim2.new(1, 0,1, 0)
 		InPage_1.Position = UDim2.new(0.5, 0, 0.5, 0)
 		InPage_1.Visible = false
@@ -2583,7 +2585,7 @@ function Library:Window(p)
 
 			UIStroke_1.Parent = FrameValueTextBox
 			UIStroke_1.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-			UIStroke_1.Color = Color3.fromRGB(255,255,255)
+			UIStroke_1.Color = Color3.fromRGB(128,128,128)
 			UIStroke_1.Thickness = 1
 			UIStroke_1.Transparency = 0.95
 
@@ -3422,7 +3424,7 @@ function Library:Window(p)
 			UICorner_3.CornerRadius = UDim.new(0,4)
 
 			UIStroke_1.Parent = KeybindValue_1
-			UIStroke_1.Color = Color3.fromRGB(255,255,255)
+			UIStroke_1.Color = Color3.fromRGB(128,128,128)
 			UIStroke_1.Thickness = 1
 			UIStroke_1.Transparency = 0.95
 
@@ -3660,7 +3662,7 @@ function Library:Window(p)
 			UIStroke_1.Parent = ColorpickBar
 			UIStroke_1.Thickness = 1
 			UIStroke_1.Transparency = 1
-			UIStroke_1.Color = Color3.fromRGB(255, 255, 255)
+			UIStroke_1.Color = Color3.fromRGB(128, 128, 128)
 			UIStroke_1.Transparency = 0.95
 
 			addToTheme('Function.Color Picker.Color Select.UIStroke', UIStroke_1)
@@ -3796,7 +3798,7 @@ function Library:Window(p)
 
 			UIStroke_11.Parent = BarValueHax_1
 			UIStroke_11.Thickness = 1
-			UIStroke_11.Color = Color3.fromRGB(255, 255, 255)
+			UIStroke_11.Color = Color3.fromRGB(128, 128, 128)
 			UIStroke_11.Transparency = 0.95
 
 			addToTheme('Function.Color Picker.Color Select.UIStroke', UIStroke_11)
@@ -3863,7 +3865,7 @@ function Library:Window(p)
 
 			UIStroke_2.Parent = BarValueRed_1
 			UIStroke_2.Thickness = 1
-			UIStroke_2.Color = Color3.fromRGB(255, 255, 255)
+			UIStroke_2.Color = Color3.fromRGB(128, 128, 128)
 			UIStroke_2.Transparency = 0.95
 
 			addToTheme('Function.Color Picker.Color Select.UIStroke', UIStroke_2)
@@ -3925,7 +3927,7 @@ function Library:Window(p)
 
 			UIStroke_3.Parent = BarValueGreen_1
 			UIStroke_3.Thickness = 1
-			UIStroke_3.Color = Color3.fromRGB(255, 255, 255)
+			UIStroke_3.Color = Color3.fromRGB(128, 128, 128)
 			UIStroke_3.Transparency = 0.95
 
 			addToTheme('Function.Color Picker.Color Select.UIStroke', UIStroke_3)
@@ -3987,7 +3989,7 @@ function Library:Window(p)
 
 			UIStroke_4.Parent = BarValueBlue_1
 			UIStroke_4.Thickness = 1
-			UIStroke_4.Color = Color3.fromRGB(255, 255, 255)
+			UIStroke_4.Color = Color3.fromRGB(128, 128, 128)
 			UIStroke_4.Transparency = 0.95
 
 			addToTheme('Function.Color Picker.Color Select.UIStroke', UIStroke_4)
@@ -4393,7 +4395,7 @@ function Library:Window(p)
 			UICorner_1.CornerRadius = UDim.new(0,4)
 
 			UIStroke_1.Parent = Frame_1
-			UIStroke_1.Color = Color3.fromRGB(255,255,255)
+			UIStroke_1.Color = Color3.fromRGB(128,128,128)
 			UIStroke_1.Thickness = 1
 			UIStroke_1.Transparency = 0.95
 
@@ -4828,7 +4830,7 @@ function Library:Window(p)
 		UIGradient_1.Color = ColorSequence.new{ColorSequenceKeypoint.new(0, Color3.fromRGB(255, 255, 255)), ColorSequenceKeypoint.new(1, Color3.fromRGB(124, 124, 124))}
 
 		UIStroke_1.Parent = Button1_1
-		UIStroke_1.Color = Color3.fromRGB(255,255,255)
+		UIStroke_1.Color = Color3.fromRGB(128,128,128)
 		UIStroke_1.Thickness = 2
 
 		UIGradient_2.Parent = UIStroke_1
